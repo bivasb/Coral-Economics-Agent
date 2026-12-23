@@ -2,6 +2,21 @@
 
 A complete multi-agent system built on the Coral Protocol that enables AI agents to communicate, collaborate, and coordinate through a thread-based messaging system.
 
+**For engineers exploring how specialized AI agents coordinate through shared threads.**
+
+## 🧭 How it works
+
+```mermaid
+flowchart TD
+    U[Developer or user] --> S[Coral Studio]
+    S <--> C[Coral MCP server]
+    C <-->|Thread messages| I[Interface agent]
+    C <-->|Thread messages| R[Deep research agent]
+    C <-->|Thread messages| G[Repository understanding agent]
+    R --> W[Web search]
+    G --> H[GitHub repository]
+```
+
 ## System Architecture
 
 - **Server**: Kotlin/Gradle-based MCP server that orchestrates agent communication
